@@ -3321,3 +3321,17 @@ data,dia_semana,hora,quem_registrou,tipo,sucesso,local,iniciativa,atividade_esca
 2026-11-30,seg,18:25,Tia Angelica,coco,sim,vaso,sozinho,,,Foi sozinho no banheiro e fez cocô
 2026-11-30,seg,19:01,Tia Angelica,xixi,sim,vaso,sozinho,,,Foi ao banheiro sozinho e fez xixi
 2026-11-30,seg,20:21,Samantha,xixi,sim,vaso,,,,Xixi no vaso
+2026-12-01,ter,07:56,Tia Angelica,xixi,sim,vaso,,,Sentado,Xixi no vaso sentado
+2026-12-01,ter,08:56,Tia Angelica,xixi,sim,vaso,,,Sentado,Xixi no vaso sentado
+2026-12-01,ter,10:10,Samantha,xixi,sim,vaso,,,Sentado,Xixi sentado
+2026-12-01,ter,11:14,Samantha,nao_fez,nao,vaso,levei,,Não fez nada,Levei no banheiro mas não fez nada
+2026-12-01,ter,12:14,Samantha,xixi,sim,vaso,,,Em pé,Xixi no vaso em pé
+2026-12-01,ter,13:14,Tia Angelica,xixi,sim,vaso,,,Em pé,Xixi em pé
+2026-12-01,ter,14:13,Samantha,xixi,sim,vaso,,,Sentado,Xixi sentado
+2026-12-01,ter,15:10,Samantha,xixi,sim,vaso,,,Em pé,Xixi em pé
+2026-12-01,ter,16:18,Samantha,xixi,sim,vaso,,,Sentado,Xixi sentado
+2026-12-01,ter,16:48,Tia Angelica,xixi_e_coco,sim,vaso,pediu,,Pediu para fazer cocô e xixi,Pediu para fazer cocô e xixi
+2026-12-01,ter,17:59,Tia Angelica,nao_fez,nao,outro,recusou,,,não quer fazer xixi
+2026-12-01,ter,18:40,Samantha,escape,sim,sofa,,,,Escape xixi no sofá
+2026-12-01,ter,20:11,Samantha,escape,sim,roupa,,,,Escape xixi
+2026-12-01,ter,20:54,Samantha,escape,sim,roupa,,,Na cama,Xixi na cama
