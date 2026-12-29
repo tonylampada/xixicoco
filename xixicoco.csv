@@ -3623,3 +3623,11 @@ data,dia_semana,hora,quem_registrou,tipo,sucesso,local,iniciativa,atividade_esca
 2026-12-27,dom,16:16,Tony,xixi,sim,vaso,,,,Xixi sentado
 2026-12-27,dom,19:17,Tony,xixi,sim,vaso,,,,Xixi sentado
 2026-12-27,dom,20:07,Tony,coco,sim,vaso,,,,Coco no vaso
+2026-12-28,seg,08:54,Tony,xixi,sim,vaso,,,,Xixi sentado
+2026-12-28,seg,10:01,Samantha,nao_fez,nao,vaso,levei,,,Levei no banheiro mas não quis fazer xixi
+2026-12-28,seg,10:54,Samantha,xixi,sim,vaso,sozinho,,,Foi sozinho no banheiro e fez xixi em pé
+2026-12-28,seg,14:31,Thomas,nao_fez,nao,vaso,,,,Foi no banheiro e não fez xixi
+2026-12-28,seg,15:55,Samantha,xixi,sim,chuveiro,,,,Xixi no banho
+2026-12-28,seg,19:50,Tony,xixi,sim,vaso,,,,Xixi sentado
+2026-12-28,seg,20:10,Tony,coco,sim,vaso,sozinho,,,Coco no vaso. Foi sozinho
+2026-12-28,seg,21:42,Tony,xixi,sim,vaso,,,,Xixi sentado
