@@ -3671,3 +3671,13 @@ data,dia_semana,hora,quem_registrou,tipo,sucesso,local,iniciativa,atividade_esca
 2026-12-31,qui,20:49,Tony,nao_fez,nao,vaso,levei,,,Pediu pra fazer coco. Levei no banheiro. Mas nem fez nada
 2026-12-31,qui,21:57,Tony,coco,sim,vaso,pediu,,,Pediu pra fazer coco. AGORA ELE FEZ BASTANTE
 2026-12-31,qui,22:55,Tony,xixi,sim,outro,levei,,,Xixi no mato. Levei
+2027-01-01,sex,08:45,Samantha,escape,sim,roupa,,correndo pela casa,,Escape. Tava correndo pela casa.
+2027-01-01,sex,10:03,Samantha,xixi,sim,vaso,,,Sentado,Xixi sentado
+2027-01-01,sex,11:31,Tony,escape,sim,roupa,,vendo tv,,Escape. Tava vendo tv
+2027-01-01,sex,11:37,Samantha,escape,sim,roupa,,,Mijada de novo,estava mijada de novo
+2027-01-01,sex,12:24,Thomas,xixi,sim,vaso,,,Em pé,Xixi em pé
+2027-01-01,sex,13:28,Samantha,nao_fez,nao,vaso,levei,,Disse não quer xixi,Levei no banheiro e disse não quer xixi
+2027-01-01,sex,15:10,Thomas,nao_fez,nao,vaso,levei,,Falou não quero xixi,Tentei levar falou não quero xixi
+2027-01-01,sex,16:54,Tony,xixi,sim,vaso,,,Sentado,Xixi sentado
+2027-01-01,sex,18:16,Samantha,xixi,sim,vaso,,,Sentado,Xixi sentado
+2027-01-01,sex,19:06,Tony,coco,sim,vaso,sozinho,,Sentado,Coco sentado foi sozinho
